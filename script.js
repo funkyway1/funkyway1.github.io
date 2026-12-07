@@ -53,37 +53,37 @@
       {
         src: "images/creator-jobs-creators.webp",
         title: "Creator Jobs: Creators Directory",
-        caption: "Clear availability labels (Looking for work, Open to offers, Not looking) and a Guild-approved toggle."
+        caption: "Creators directory with clear availability labels (Looking for work, Open to offers, Not looking) and a Guild-approved toggle."
       },
       {
         src: "images/creator-jobs-teams.webp",
         title: "Creator Jobs: Teams Directory",
-        caption: "Shows member count, open roles, ratings, and size sliders to filter between small mod groups and big servers."
+        caption: "Teams directory showing member count, open roles, ratings, and size sliders to filter between small mod groups and big servers."
       },
       {
         src: "images/creator-jobs-modal.webp",
         title: "Creator Jobs: Open Position Modal",
-        caption: "Shows pay, remote status, and Quick Apply in a modal so you don't lose your sidebar filters or scroll position."
+        caption: "Opening a listing shows pay, remote status, and Quick Apply in a modal so you don't lose your sidebar filters or scroll position."
       },
       {
         src: "images/creator-jobs-creator-profile.webp",
         title: "Creator Jobs: Creator Profile",
-        caption: "Past teams on the left, projects in the middle, and tools, languages, and timezone on the right."
+        caption: "Three-column creator profile keeping past teams on the left, projects in the middle, and tools, languages, and timezone on the right."
       },
       {
         src: "images/creator-jobs-team-profile.webp",
         title: "Creator Jobs: Team Profile",
-        caption: "Shipped projects, open positions, admins, and how many members speak each language."
+        caption: "Team profile listing shipped projects, open positions, admins, and how many members speak each language."
       },
       {
         src: "images/creator-jobs-add-project.webp",
         title: "Creator Jobs: Add a Project",
-        caption: "Two-step upload (Overview then Description) using skill and tool tags."
+        caption: "Two-step project upload (Overview then Description) using skill and tool tags so work shows up cleanly in search."
       },
       {
         src: "images/creator-jobs-messages.webp",
         title: "Creator Jobs: Messages",
-        caption: "All / Unread / Archived filters and the sender's team role pinned right in the header (Hugo | BlockShot Admin)."
+        caption: "Built-in chat with All / Unread / Archived filters and the sender's team role right in the header (Hugo | BlockShot Admin)."
       },
       {
         src: "images/creator-jobs-login.webp",
